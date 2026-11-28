@@ -1,3 +1,25 @@
+# Desanta-VI-AMD
+
+**VIctory-NVIDIA with Desanta-VI's crash and memory fixes, packaged for AMD cards** (made for an
+RX 9070 + Ryzen 7 5800X3D + 32 GB). **Not tested on an AMD card yet.** This repository contains no
+game files: you need your own legally obtained dump of the Xbox Series build v1.0.2.1.
+
+**Download:** the ready-to-run zip is under [Releases](../../releases). Unzip it, put `victory.exe`
+and `Play-AMD.cmd` next to your `game_scarlett_master.exe`, and double-click `Play-AMD.cmd`.
+If the first start asks to download NVIDIA's DLSS or AMD's FSR 3 files, answer **no**; on Windows 10
+say **yes** to Microsoft's Direct3D 12 runtime. The zip's `README.txt` has the details.
+
+What is added to [VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) (commit a4d05e7):
+the last commit of this branch, ported from [Desanta-VI](https://github.com/DESANTAcmon/Desanta-VI):
+no crash when a gun is drawn, none from depth-twin copies of different shape, and a guard on the PC
+memory shared with the graphics card (new windows held back before the limit, idle copies let go
+sooner), plus `Play-AMD.cmd`: Series S, no DLSS, no frame generation (in this build FSR 3 frame
+generation needs NVIDIA's DLSS; without it the game stops at the start), finer memory windows.
+
+The README of VIctory-NVIDIA follows.
+
+---
+
 # VIctory on NVIDIA
 
 > **Reporting a problem?** Please attach **both** logs from the run that went
