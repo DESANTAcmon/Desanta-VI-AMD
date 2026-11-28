@@ -117,7 +117,9 @@ if ($Dlss -ne 'off') {
 }
 # AMD FSR 3 frame generation: made ready as DLSS Frame Generation is (on, or ready and off for the F1 menu).
 # auto: the layer uses it only where DLSS Frame Generation does not run; fsr: DLSS Frame Generation is not asked.
-if ($FgType -ne 'dlss' -and ($FrameGen -or -not $NoFrameGenReady)) {
+# Only with DLSS on, as `victory play` does: made ready without DLSS's upscaling the title's FidelityFX is left
+# with AMD's files, and the title stopped at the start (#331, #459) or, on a 16 GB PC, started without its saves.
+if ($settings.VICTORY_DLSS -eq '1' -and $FgType -ne 'dlss' -and ($FrameGen -or -not $NoFrameGenReady)) {
     $fx = if ($env:VICTORY_FIDELITYFX_DIR) { $env:VICTORY_FIDELITYFX_DIR } else { Join-Path $repo 'amd-sdk\FidelityFX\bin' }
     # Asked whatever is here: the layer checks the files and the card, and the start's notice (on the picture for
     # its first 30 s, and in this window) says what runs and why not. On Series X without DLSS it stays off: the
