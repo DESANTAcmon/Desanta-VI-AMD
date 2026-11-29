@@ -45,6 +45,13 @@ Tips:
 - Close other programs while playing (Discord, browsers, launchers): with 16 GB every GB counts.
 - In the game: **F1** settings menu, **F3** stats. FULLSCREEN (NO BORDER) in F1 gives steadier
   frame pacing.
+- Leave **MFG UNLOCKER** in F1 **off**. It is a third-party mod (not from NVIDIA, not part of
+  Desanta-VI 2) that makes an RTX 20/30 card pose as a newer one for DLSS frame generation. On the
+  test PCs it either failed to start or loaded the graphics card heavily and lowered the real fps.
+  The built-in FSR 3 frame generation is what the numbers above use. If you already turned it on:
+  close the game, delete `%LOCALAPPDATA%\victory\victory-settings.txt`, start it again.
+- Testing it? Open an issue with your CPU, RAM (sticks and speed), GPU, fps in the city and in quiet
+  places, how long you played, and the newest log from `%LOCALAPPDATA%\victory\logs\`.
 - Saves are in `%LOCALAPPDATA%\victory\data`. Back them up now and then.
 - A controller works (Xbox pad; a PS4/PS5 pad through DS4Windows).
 
