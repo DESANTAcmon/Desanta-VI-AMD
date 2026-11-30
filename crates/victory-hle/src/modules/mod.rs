@@ -21,6 +21,7 @@ pub mod dstorage;
 pub mod fidelityfx;
 #[cfg(windows)]
 pub mod files;
+pub mod glyphs;
 pub mod gameinput;
 pub mod kernel;
 #[cfg(windows)]
